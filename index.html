@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChronoPulse — Interactive Digital Clock</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="clock-card">
+        <div class="top-bar">
+            <span id="greeting" class="greeting-pill">Good Morning</span>
+            <button id="format-toggle" class="toggle-btn" aria-label="Toggle time format">
+                Switch to 24H
+            </button>
+        </div>
+        <div class="time-wrapper">
+            <span id="clock" class="clock-digits">00:00:00</span>
+            <span id="ampm" class="ampm-badge">AM</span>
+        </div>
+
+        <p id="date" class="date-text">Loading date...</p>
+
+        <div class="progress-track" title="60-second cycle progress">
+            <div id="second-bar" class="progress-fill"></div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
